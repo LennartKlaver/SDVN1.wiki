@@ -21,7 +21,8 @@ Signal sampling.
 
 The hard part of decoding On Off Keying is to make the timing accurate. Imagine that your data has a lot of zeros in it, then your receiver has to keep track of time to determine how many zeros there are. In a perfect system this would not be an issue, but unfortunate accurate timing is not so easy. One interrupt at the wrong moment can make your entire receiver unstable. Therefore, Shine uses a different kind of modulation.
 
-![](https://github.com/LennartKlaver/SDVN1/tree/master/Documentation/PulsePositionModulation.png)
+![](https://github.com/LennartKlaver/SDVN1/blob/master/Documentation/PulsePositionModulation.png)
+
 Modulation in Shine
 
 Shine uses Pulse Position Modulation, a type of modulation that encodes timing information in the data. Instead of encoding data in signal levels we encode data in pulse time. Each bit is indicated by a high pulse (LED on) for a fixed defined period, and then followed by one or two periods low (LED off) depending on the bit value. This way, timing information is passed during the high period, and data during the low period. This assures stable timing, and even more important: no flickering during transmission.
