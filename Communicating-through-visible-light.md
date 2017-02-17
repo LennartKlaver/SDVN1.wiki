@@ -7,7 +7,7 @@ The first part, data encoding, is easy to understand. Take On-Off-Keying as an e
 
 The receiver consists of a photodiode which signals are amplified by an op-amp, and then fed into a 12-bits analog-to-digital converter. This ADC takes momentary samples of the light intensity, triggered by the microcontroller. What the program on the microcontroller sees is thus a partly representation of the physical signal, but it still is meaningless to the system. If we take On-Off-keying as our example, we need to know when to look at the samples, and then threshold the intensity to resolve the original binary data.
 
-![](https://github.com/LennartKlaver/SDVN1/Documentation/signal.png)
+![](https://github.com/LennartKlaver/SDVN1/blob/master/Documentation/signal.png)
 Signal after transmission. 	
 
 [[https://github.com/LennartKlaver/SDVN1/tree/master/Documentation/signalnoise.png]]
