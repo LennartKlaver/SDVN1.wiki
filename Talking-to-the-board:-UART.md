@@ -25,8 +25,8 @@ A frame looks like 0xC0 ............. 0xC0 with:
 On data reception:
 * If we received 0xC0 we start listening to the data.
 * If we receive 0xDB we look for the next character which is special.
-** 0xDC will make the character 0xC0.
-** 0xDD will make the character 0xDB.
+  * 0xDC will make the character 0xC0.
+  * 0xDD will make the character 0xDB.
 * We have a complete frame if we receive 0xC0 again.
 
 Receiving data from the board
