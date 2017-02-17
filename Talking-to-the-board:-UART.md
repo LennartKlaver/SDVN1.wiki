@@ -18,18 +18,16 @@ Do not forget to do the reverse mapping on received data.
 Summarizing SLIP
 
 A frame looks like 0xC0 ............. 0xC0 with:
-
-    The first three bytes indicating the direction (these are not transmitted but absorbed by the hardware).
-    If 0xCO occurs in data we replace it with 0xDB 0xDC.
-    If 0xDB occurs in data we replace it with 0xDB 0xDD.
+* The first three bytes indicating the direction (these are not transmitted but absorbed by the hardware).
+* If 0xCO occurs in data we replace it with 0xDB 0xDC.
+* If 0xDB occurs in data we replace it with 0xDB 0xDD.
 
 On data reception:
-
-    If we received 0xC0 we start listening to the data.
-    If we receive 0xDB we look for the next character which is special.
-        0xDC will make the character 0xC0.
-        0xDD will make the character 0xDB.
-    We have a complete frame if we receive 0xC0 again.
+* If we received 0xC0 we start listening to the data.
+* If we receive 0xDB we look for the next character which is special.
+** 0xDC will make the character 0xC0.
+** 0xDD will make the character 0xDB.
+* We have a complete frame if we receive 0xC0 again.
 
 Receiving data from the board
 
